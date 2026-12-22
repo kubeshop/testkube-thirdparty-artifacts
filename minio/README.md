@@ -135,7 +135,15 @@ defaultBuckets: "testkube-artifacts"
 | `DOCKERHUB_USERNAME` | Avoid Docker Hub rate limits |
 | `DOCKERHUB_TOKEN` | Avoid Docker Hub rate limits |
 | `OPENAI_API_KEY` | Generate PR descriptions |
-| `GKE_SA_KEY_PROD` | Push to Google Artifact Registry |
+
+## Required Variables
+
+Repository variables (not secrets), used to push to Google Artifact Registry with GitHub OIDC.
+
+| Variable | Purpose |
+|----------|---------|
+| `GAR_WIF_PROVIDER` | Workload Identity provider resource name |
+| `GAR_SERVICE_ACCOUNT` | Service account to impersonate |
 
 ## 🏗️ Building Manually
 
